@@ -4,7 +4,7 @@
 
 ### Cybersecurity Engineering • Embedded Systems Security • Information Assurance
 
-<img src="assets/john-nguyen-grad.webp" alt="John Nguyen" width="260">
+<img src="john-nguyen-grad.webp" alt="John Nguyen" width="260">
 
 <br><br>
 
